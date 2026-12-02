@@ -1,0 +1,21 @@
+{
+  "name": "crm-pro-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "云客 CRM Pro 后端 API（Express + PostgreSQL + JWT 账号密码 + RBAC）",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "verify": "node src/verify.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  }
+}
